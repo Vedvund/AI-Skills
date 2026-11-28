@@ -1,0 +1,14 @@
+# Optional local secret scan before each commit.
+# Setup once: brew install pre-commit && pre-commit install
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.21.2
+    hooks:
+      - id: gitleaks
+  - repo: local
+    hooks:
+      - id: validate-skills
+        name: validate skills
+        entry: python3 validate.py
+        language: system
+        pass_filenames: false

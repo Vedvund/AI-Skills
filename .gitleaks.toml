@@ -1,0 +1,3 @@
+# gitleaks config: default rules, plus room for allowlists if you hit false positives.
+[extend]
+useDefault = true

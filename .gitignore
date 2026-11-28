@@ -1,0 +1,22 @@
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Secrets: never commit these
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.*
+*.secret
+
+# Private, client-specific skills (prefer a separate private repo, see README)
+private/
+
+# Python
+__pycache__/
+.venv/
