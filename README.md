@@ -12,7 +12,7 @@ instructions. Other people are welcome to reuse them (MIT).
 
 | Skill | What it does |
 |---|---|
-| [write-agent-brief](write-agent-brief/SKILL.md) | Turns a rough task description or voice note into a strong first message for any AI agent: what, why, context, worries, and a checkable "done". |
+| [write-agent-brief](write-agent-brief/SKILL.md) | Turns a rough task description or voice note into a strong first message for any AI agent: the whole job, why, context, worries, and a checkable "done". Also fixes a first message after a bad answer, so you edit instead of arguing. |
 
 ## Install
 
