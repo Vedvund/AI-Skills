@@ -1,0 +1,28 @@
+<!doctype html>
+<!-- One file per screen and platform. Save as design/screens/web/ORD-01-order-list.html -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORD-01 / Web / Orders / Order list</title>
+<link rel="stylesheet" href="../../tokens.css">
+<link rel="stylesheet" href="../../components.css">
+</head>
+<body>
+
+<div data-state="DEF">
+  <main><h1>Orders</h1></main>
+</div>
+
+<div data-state="EMP-1" hidden>
+  <main><h1>Orders</h1></main>
+</div>
+
+<!-- Two versions of one state: add a name after a dot -->
+<div data-state="ERR.load" hidden>
+  <main><h1>Orders</h1></main>
+</div>
+
+<script src="../../states.js"></script>
+</body>
+</html>
