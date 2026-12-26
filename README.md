@@ -13,6 +13,7 @@ instructions. Other people are welcome to reuse them (MIT).
 | Skill | What it does |
 |---|---|
 | [write-agent-brief](write-agent-brief/SKILL.md) | Turns a rough task description or voice note into a strong first message for any AI agent: the whole job, why, context, worries, and a checkable "done". Also fixes a first message after a bad answer, so you edit instead of arguing. |
+| [design-full-product](design-full-product/SKILL.md) | Turns a project folder into a complete product design: every screen listed and approved, then a design system, web and mobile screens, prototype and handoff. Works on a Claude Design canvas or as HTML in any agent, and a script checks that no listed screen was missed. |
 
 ## Install
 
@@ -35,6 +36,12 @@ directory, so `git pull` updates every agent at once. Re-run it after adding a s
 The script only creates or replaces symlinks. It never overwrites real files or
 folders, it skips links that point somewhere else, and it removes broken links.
 To use other directories: `SKILL_TARGETS="dir1 dir2" ./install.sh`.
+
+### Use in the Claude app
+
+Zip one skill folder, for example `zip -r design-full-product.zip design-full-product`,
+then upload it in Claude under Plugins > Add > Upload plugin. Code execution must be on.
+On Team and Enterprise plans you can share it with your organisation.
 
 ## Add a new skill
 
